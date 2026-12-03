@@ -1,0 +1,5 @@
+user_detail = input()
+name , email = user_detail.strip().split(",")
+first_name, last_name = name.strip().title().split(" ")
+email = email.strip().lower()
+print(f"First Name: {first_name}\nLast Name: {last_name} \nEmail: {email}")
